@@ -1,0 +1,23 @@
+import { ItemTransportavel } from "./ItemTransportavel";
+
+
+class Eletronico extends ItemTransportavel{
+
+    private voltagem: number;
+    
+
+    constructor(id: number, voltagem: number,peso: number) {
+        super(id,peso);
+        this.voltagem = voltagem;
+    }
+
+    getVoltagem(): number {
+        return this.voltagem;
+    }
+
+    setVoltagem(voltagem: number): void {
+        this.voltagem = voltagem;
+    
+    }
+
+}export {Eletronico}
